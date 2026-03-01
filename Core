@@ -1,0 +1,121 @@
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #FFF1EC;
+        margin: 0;
+        padding: 0;
+    }
+
+    header {
+        background-color: #FF9E8A;
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .container {
+        max-width: 750px;
+        margin: 30px auto;
+        background: #FFFFFF;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        border-top: 6px solid #FFD6C9;
+    }
+
+    h2 {
+        text-align: center;
+        color: #d66f5c;
+    }
+
+    /* Illustration (paper stays vintage) */
+    .paper {
+        width: 300px;
+        height: 150px;
+        background: #fdf5d7;
+        border: 2px solid #e6d7a8;
+        border-radius: 6px;
+        box-shadow: 2px 4px 8px rgba(0,0,0,0.15);
+        position: relative;
+    }
+
+    .ink {
+        width: 40px;
+        height: 40px;
+        background: #1c1c1c;
+        border-radius: 6px;
+        position: absolute;
+        right: 140px;
+        bottom: 5px;
+    }
+
+    .pen {
+        width: 160px;
+        height: 6px;
+        background: #444;
+        position: absolute;
+        top: 50px;
+        left: 180px;
+        transform: rotate(-25deg);
+        border-radius: 3px;
+    }
+
+    .pen::after {
+        content: "";
+        position: absolute;
+        right: -8px;
+        top: -3px;
+        border-left: 8px solid #c9a23f;
+        border-top: 6px solid transparent;
+        border-bottom: 6px solid transparent;
+    }
+
+    label {
+        display: block;
+        margin-top: 12px;
+        font-weight: bold;
+        color: #555;
+    }
+
+    input, textarea, select {
+        width: 100%;
+        padding: 9px;
+        margin-top: 5px;
+        border-radius: 8px;
+        border: 1px solid #FFD6C9;
+        background-color: #FFF9F7;
+    }
+
+    button {
+        margin-top: 15px;
+        padding: 10px 16px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    .submit-btn {
+        background-color: #FF9E8A;
+        color: white;
+    }
+
+    .submit-btn:hover {
+        background-color: #f08672;
+    }
+
+    .details-btn {
+        background-color: #FFD6C9;
+        color: #444;
+        margin-left: 10px;
+    }
+
+    #extraDetails {
+        display: none;
+        margin-top: 20px;
+        padding: 15px;
+        background: #FFF1EC;
+        border-radius: 10px;
+        border: 1px solid #FFD6C9;
+    }
+</style>
